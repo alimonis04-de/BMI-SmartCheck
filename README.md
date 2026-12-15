@@ -14,7 +14,7 @@
 
 ---
 
-## 🚀 About The Project
+## About The Project
 
 **BMI SmartCheck** is a beginner-friendly Body Mass Index calculator developed using HTML and JavaScript.
 
@@ -22,7 +22,7 @@ It calculates a user's BMI based on their weight in kilograms and height in mete
 
 This project is part of my journey towards mastering JavaScript and improving my programming logic.
 
-## ✨ Features
+## Features
 
 - ⚖️ Calculate Body Mass Index (BMI).
 - 📏 Weight input in kilograms (kg).
@@ -31,7 +31,7 @@ This project is part of my journey towards mastering JavaScript and improving my
 - 📊 BMI category identification.
 - 💬 Display results through JavaScript alerts and console messages.
 
-## 📊 BMI Classification
+## BMI Classification
 
 | BMI Range   | Category      |
 | ----------- | ------------- |
@@ -42,7 +42,7 @@ This project is part of my journey towards mastering JavaScript and improving my
 
 *These are adult classification ranges (20+). Teenagers require age- and sex-specific BMI percentiles.*
 
-## 🛠️ Built With
+## Built With
 
 <p align="left">   <img src="https://skillicons.dev/icons?i=html,js,vscode,github](https://skillicons.dev/icons?i=html,js,vscode,github)" alt="Technologies"> </p>
 
@@ -53,7 +53,7 @@ This project is part of my journey towards mastering JavaScript and improving my
 | VS Code    | Development environment |
 | GitHub     | Project hosting         |
 
-## 🧠 JavaScript Concepts Practised
+## JavaScript Concepts Practised
 
 - Variables (Numbers and Strings)
 - `prompt()` and `alert()`
@@ -64,7 +64,7 @@ This project is part of my journey towards mastering JavaScript and improving my
 - `if`, `else if` and `else`
 - String Concatenation
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 BMI-SmartCheck/
@@ -92,6 +92,3 @@ BMI-SmartCheck/
 
 ---
 
-<p align="center">
-&#x20; \<i>"Don't just write code. Understand the logic behind it."\</i>
-\</p>
