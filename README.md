@@ -3,10 +3,11 @@
 <h3 align="center">✨ Calculate • Understand • Learn ✨</h3>
 
 <p align="center">   
-<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+BMI+SmartCheck!;Your+Simple+BMI+Calculator;Built+with+HTML+%26+JavaScript;Learning+JavaScript+One+Project+at+a+Time](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+BMI+SmartCheck!;Your+Simple+BMI+Calculator;Built+with+HTML+%26+JavaScript;Learning+JavaScript+One+Project+at+a+Time)!" alt="Typing Animation"> </p>
+<img src="https://media.tenor.com/8J5FQQfJgHEAAAAM/typing-messenger.gif" alt="Typing Animation"> </p>
 
-<p align="center">   <img src="[https://img.shields.io/badge/Project-Beginner%20Friendly-brightgreen?style=for-the-badge](https://img.shields.io/badge/Project-Beginner%20Friendly-brightgreen?style=for-the-badge)">   
-  <img src="[https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5](https://img.shields.io/badge/HTML-5-orange?style=for-the-badge\&logo=html5)">   
+<p align="center">   <img src="https://img.shields.io/badge/Project-Beginner%20Friendly-brightgreen?style=for-the-badge
+                       (https://img.shields.io/badge/Project-Beginner%20Friendly-brightgreen?style=for-the-badge)">   
+  <img src="https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5](https://img.shields.io/badge/HTML-5-orange?style=for-the-badge\&logo=html5)">   
   <img src="[https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript](https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge\&logo=javascript)"> </p>
 
 ---
@@ -41,7 +42,7 @@ This project is part of my journey towards mastering JavaScript and improving my
 
 ## 🛠️ Built With
 
-<p align="left">   <img src="[https://skillicons.dev/icons?i=html,js,vscode,github](https://skillicons.dev/icons?i=html,js,vscode,github)" alt="Technologies"> </p>
+<p align="left">   <img src="https://skillicons.dev/icons?i=html,js,vscode,github](https://skillicons.dev/icons?i=html,js,vscode,github)" alt="Technologies"> </p>
 
 | Technology | Purpose                 |
 | ---------- | ----------------------- |
@@ -81,7 +82,7 @@ BMI-SmartCheck/
 
 ## 👨‍💻 Developer
 
-<p align="center">   <img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F7B42C&center=true&vCenter=true&width=450&lines=Qazi+Ali+Monis;Aspiring+Web+Developer;Learning+by+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=F7B42C\&center=true\&vCenter=true\&width=450\&lines=Qazi+Ali+Monis;Aspiring+Web+Developer;Learning+by+Building)!" alt="Developer Animation"> </p>
+<p align="center">   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F7B42C&center=true&vCenter=true&width=450&lines=Qazi+Ali+Monis;Aspiring+Web+Developer;Learning+by+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=F7B42C\&center=true\&vCenter=true\&width=450\&lines=Qazi+Ali+Monis;Aspiring+Web+Developer;Learning+by+Building)!" alt="Developer Animation"> </p>
 
 <p align="center">   <b>Learning • Building • Improving</b> </p>
 
